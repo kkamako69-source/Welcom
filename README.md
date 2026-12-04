@@ -33,3 +33,7 @@ Cette version est conservée comme copie alternative. La balise canonical pointe
 ## Sécurité et qualité
 
 Les contrôles HTML/JavaScript et CodeQL s'exécutent via GitHub Actions. Dependabot surveille les actions GitHub chaque semaine. La page reste une copie alternative ; la source éditoriale officielle est `Morning_Starr-pro`.
+
+## Programme de revue qualité
+
+Le dépôt possède maintenant un contrôle statique commun, exécuté à chaque pull request, sur les commits de `main` et chaque semaine. Lance `python tools/review_errors.py --json quality-report.json` pour produire un rapport. Voir [QUALITY_REVIEW.md](QUALITY_REVIEW.md) pour les contrôles et leurs limites.
