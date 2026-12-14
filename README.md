@@ -37,3 +37,8 @@ Les contrôles HTML/JavaScript et CodeQL s'exécutent via GitHub Actions. Depend
 ## Programme de revue qualité
 
 Le dépôt possède maintenant un contrôle statique commun, exécuté à chaque pull request, sur les commits de `main` et chaque semaine. Lance `python tools/review_errors.py --json quality-report.json` pour produire un rapport. Voir [QUALITY_REVIEW.md](QUALITY_REVIEW.md) pour les contrôles et leurs limites.
+
+
+## Présentation de la copie alternative
+
+La page d'accueil est désormais une passerelle clairement identifiée vers le site canonique [Morning_Starr-pro](https://kkamako69-source.github.io/Morning_Starr-pro/). L'ancien site est conservé à la racine sous `legacy-index.html` et ne doit plus recevoir de nouvelles évolutions fonctionnelles.
